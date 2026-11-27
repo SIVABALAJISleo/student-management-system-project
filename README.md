@@ -22,7 +22,7 @@ Technology Stack
 
 Installation and Setup
 
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/SIVABALAJISleo/student-management-system-project
 cd week-2-react-student-management
 npm install
 npm start
