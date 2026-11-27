@@ -1,23 +1,36 @@
-Student Management System
-Student Management System made with MERN Stack. A Project for the beginners.
+Student Management System – React
 
-TechStack and Designs
-Node
-Express
-React
-MongoDB
-MaterialUI
-Prerequisites
-Node
-npm/yarn
-How to start
-Fork the project download the code open your favorite IDE
+Project Overview
 
-Open terminal type command
-npm i
-Start the server
+A web-based Student Management System developed using React.js to manage student information through a simple and user-friendly interface.
+
+Features
+
+- Add new student records.
+- View registered students.
+- Update student information.
+- Delete student records.
+- Search and manage student details.
+- Responsive user interface.
+
+Technology Stack
+
+- Frontend: React.js
+- Language: JavaScript
+- Styling: CSS
+- Package Manager: npm
+
+Installation and Setup
+
+git clone YOUR_REPOSITORY_URL
+cd week-2-react-student-management
+npm install
 npm start
-Split the terminal and type
-cd client
-npm i
-npm start
+
+Project Objective
+
+To understand React components, state management, event handling, and CRUD operations through a student management application.
+
+Expected Outcome
+
+A functional React application that provides basic student record management.
